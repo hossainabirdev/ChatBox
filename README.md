@@ -6,7 +6,7 @@ A real-time messaging PWA that brings together the best of WhatsApp, Messenger, 
 
 **Live demo:** https://chatbox01.pages.dev
 
-## What's new in v174
+## What's new
 
 - Login-logo wave restored — the logo ripple waves forever again, like the old app.
 - Emoji panel now rises in with a gentle 180 ms fade.
