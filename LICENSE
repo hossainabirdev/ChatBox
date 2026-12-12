@@ -1,24 +1,89 @@
-PROPRIETARY LICENSE
+ChatBox Proprietary License
+Copyright (c) 2026 Abir Hossain. All rights reserved.
 
-© 2026 Abir Hossain. All Rights Reserved.
+ChatBox is designed, built and owned by Abir Hossain.
 
-This software and all associated files, designs, assets, and documentation are the exclusive intellectual property of Abir Hossain, protected under the Copyright Act of Bangladesh and applicable international copyright laws and treaties.
+1. OWNERSHIP
+ChatBox -- including its source code, user interface, design, layout,
+graphics, icons, name, logo, branding, documentation, database schema,
+and every other part of this repository and the official hosted app --
+is the exclusive intellectual property of Abir Hossain. No ownership
+right of any kind is transferred to you by accessing, viewing, or using
+ChatBox.
 
-You may view the source code for learning and personal, non-commercial use only.
+2. NO LICENSE GRANTED
+This is proprietary software. NO open-source or other license is granted.
+Except for (a) viewing this repository through GitHub's own interface,
+and (b) using the official hosted ChatBox app as an end user, you are
+granted NO right to use this software or any part of it in any way.
+Viewing the code does not grant any right to copy or reuse it. A fork
+made through GitHub's platform features grants no right beyond what
+GitHub's Terms of Service require, and in particular no right to host,
+deploy, distribute, modify, or commercially use ChatBox.
 
-The following are strictly prohibited without prior written permission from Abir Hossain:
+3. PROHIBITED ACTS
+Without the prior written permission of Abir Hossain, you may NOT, in
+whole or in part, directly or indirectly:
 
-- Commercial use of any kind
-- Copying, redistribution, or republication, in whole or in part
-- Modification, adaptation, or derivative works
-- Rewriting or porting to another programming language, framework, or platform
-- Hosting, deploying, or operating a public or private instance for others
-- Rebranding, renaming, or presenting this work as your own
-- Selling, sublicensing, renting, or leasing
-- Removing or altering copyright, license, or attribution notices
+  - copy, reproduce, download for reuse, clone for reuse, or store this
+    software or any part of it for any purpose other than viewing it on
+    GitHub as stated above;
+  - modify, adapt, translate, port, or rewrite this software -- including
+    rewriting it in another programming language, framework, or platform,
+    or recreating its design, features, or behaviour as a derivative or
+    clone;
+  - create derivative works based on ChatBox, or incorporate any part of
+    it into another product, service, website, or app;
+  - host, deploy, publish, mirror, distribute, redistribute, sublicense,
+    or make this software available to any third party, whether free or
+    paid, public or private;
+  - rebrand, rename, or present ChatBox or any derivative of it under
+    another name, logo, or identity, or claim it as your own work;
+  - remove, alter, hide, or obscure any copyright notice, license notice,
+    attribution, watermark, fingerprint, or ownership marking in this
+    software;
+  - sell, rent, lease, charge for, or otherwise commercially exploit this
+    software or any part of it, or use it to generate revenue in any way,
+    including advertising, subscriptions, or paid services;
+  - use this software, its code, design, or content to train, fine-tune,
+    or evaluate any machine-learning or AI model, or include it in any
+    dataset for that purpose;
+  - reverse engineer, decompile, or disassemble this software, except to
+    the limited extent that applicable law expressly prohibits this
+    restriction.
 
-Any unauthorized use is a violation of copyright law and may result in legal action, including claims for damages, injunctive relief, and penalties under applicable law.
+4. PERMISSION
+Any use not expressly allowed above requires the prior written
+permission of Abir Hossain. Permission requests:
+  GitHub: https://github.com/hossainabirdev
+  Email:  hossainabirdev@gmail.com
+Silence is not permission. Permission, if granted, applies only to the
+specific use granted, in writing, and may be revoked for misuse.
 
-This software is provided "as is", without warranty of any kind. Abir Hossain shall not be liable for any claim, damages, or other liability arising from the use of this software.
+5. ENFORCEMENT
+ChatBox is protected under the Copyright Act, 2000 of Bangladesh
+(Act No. 28 of 2000), the Berne Convention for the Protection of
+Literary and Artistic Works, and the copyright laws of other applicable
+jurisdictions. Unauthorized copying, modification, hosting, rebranding,
+or commercial use is copyright infringement. Abir Hossain reserves the
+right to pursue all available remedies, including takedown notices
+(including DMCA notices), injunctive relief, damages, and legal action
+in the courts of Bangladesh or any other competent jurisdiction, without
+further notice.
 
-For permission requests, contact Abir Hossain.
+6. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. GENERAL
+If any provision of this license is held unenforceable, the remaining
+provisions remain in full effect. This license is governed by the laws
+of Bangladesh. Failure to enforce any provision is not a waiver of the
+right to enforce it later.
+
+Ownership fingerprint (SHA-256): 934479c58f2f61a47f7f1079b19270e37c2badfb47fbd99d28f2e77494a3ae87

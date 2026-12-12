@@ -2,14 +2,15 @@
 
 # ChatBox
 
+> **© 2026 Abir Hossain. All rights reserved.** ChatBox is proprietary software — no copying, modification, rewriting (in any language), hosting, rebranding, redistribution, or commercial use without the prior written permission of Abir Hossain. See [LICENSE](LICENSE).
+
 A real-time messaging PWA that brings together the best of WhatsApp, Messenger, Instagram and Snapchat — and adds what none of them have: 13 games inside your chats, Watch Together, and group games you can spectate live.
 
 **Live demo:** https://chatbox01.pages.dev
 
 ## What's new
 
-- Login-logo wave restored — the logo ripple waves forever again, like the old app.
-- Emoji panel now rises in with a gentle 180 ms fade.
+- Lock sync actually works now — the server table was created without the database permission (GRANT), so every sync request failed with 42501 "permission denied" and the table stayed empty. The GRANT is applied live and verified. On top of that, sync is merge-safe (a fresh device never pushes an empty row, an empty server row never wipes real locks), VISIBLE in Settings → Privacy & lock (last sync time / failure message + a "Sync now" button), and re-syncs when the app comes back to the foreground.
 
 ## Why ChatBox?
 
@@ -87,11 +88,13 @@ scoped by RLS; real secrets (service_role, TURN, VAPID, Brevo, Realtime app
 secret) live only in the Supabase / Cloudflare dashboards, never in this repo.
 
 The single-file shape is deliberate: zero build step, one file to deploy. As
-the file grows (v174: ~40,000 lines), the plan is to split it into ES modules
+the file grows (41,098 lines), the plan is to split it into ES modules
 — app shell, chats, calls, games — behind a small build step that still ships
 one deployable file, so the deploy story does not change.
 
 ## Setup
+
+> For the owner and anyone with prior written permission only. These steps grant no right to copy, host, or reuse ChatBox — see [LICENSE](LICENSE).
 
 ```bash
 git clone https://github.com/hossainabirdev/ChatBox.git
@@ -104,7 +107,7 @@ npx serve .
 Backend (one-time, in your own Supabase project):
 
 1. Create a Supabase project; note the project URL and anon key.
-2. **version needs no new SQL.** If you are setting the backend up from scratch,
+2. **No new SQL for the database record.** `supabase-v175.sql` is prepared, not applied — it records the database state and the two Edge Function redeploys (verify-and-reset REQUIRED for PIN reset, request-recovery-code optional). If you are setting the backend up from scratch,
    run the check-first queries in `supabase-v172.sql` first, then run one
    section at a time — the file's header notes which sections are done,
    stopped, or must not be run.
@@ -116,21 +119,37 @@ Backend (one-time, in your own Supabase project):
 
 ```
 .
-├── index.html            # the whole app (v174)
+├── index.html            # the whole app
 ├── sw.js                 # service worker — offline shell + push
 ├── manifest.json         # PWA manifest
 ├── logo.png  icon-*.png  # app icons
 ├── favicon.svg
 ├── chatbox-call-doodle-bg.jpg
 ├── _headers              # Cloudflare Pages headers
-├── supabase-v172.sql     # backend migration (partially run live 20 Nov 2026 — A/B/C/F done, D/E need rework; v174 needs no new SQL)
+├── supabase-v172.sql     # backend migration (partially run live 20 Nov 2026 — see its header for done/stopped/must-not-run)
+├── supabase-v175.sql     # database record — PREPARED, not applied; no new SQL (see its §2); Edge Function redeploys in §3
+├── supabase-v179.sql     # lock sync table (chatbox_lock_state, RLS owner-only)
+├── supabase-v180.sql     # GRANT fix for the lock sync table
 ├── assets/banner.gif     # README banner
 ├── README.md
 ├── DEPLOY_GUIDE.md       # Cloudflare deploy + GitHub push steps
 ├── .env.example          # secret names only — never real values
-└── LICENSE               # MIT
+├── LICENSE               # ChatBox Proprietary License — all rights reserved
+└── COPYRIGHT             # Copyright (c) 2026 Abir Hossain
 ```
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+ChatBox is designed, built and owned by **Abir Hossain**. **Copyright © 2026 Abir Hossain — all rights reserved.**
+
+ChatBox is **proprietary software; no open-source license is granted.** Viewing this repository on GitHub, or using the official hosted app as an end user, grants no right to reuse the code. Without the prior written permission of Abir Hossain, you may **not**:
+
+- copy, reproduce, or clone-for-reuse this software or any part of it;
+- modify, adapt, translate, port, or rewrite it — including rewriting it in another programming language, framework, or platform, or recreating it as a derivative or clone;
+- host, deploy, publish, mirror, distribute, or redistribute it, free or paid;
+- rebrand or rename it, or present it (or any derivative) as your own work;
+- remove or alter any copyright notice, attribution, watermark, or fingerprint;
+- sell it, charge for it, or use it commercially or to generate revenue in any way;
+- use it to train, fine-tune, or evaluate any machine-learning or AI model.
+
+ChatBox is protected under the **Copyright Act, 2000 of Bangladesh** and the **Berne Convention**. Unauthorized use is copyright infringement and may lead to takedown notices and legal action. Full terms: [LICENSE](LICENSE) and [COPYRIGHT](COPYRIGHT). Permission requests: [github.com/hossainabirdev](https://github.com/hossainabirdev) · hossainabirdev@gmail.com.
