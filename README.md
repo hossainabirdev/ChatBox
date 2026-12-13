@@ -2,7 +2,7 @@
 
 # ChatBox
 
-> **© 2026 Abir Hossain. All rights reserved.** ChatBox is proprietary software — no copying, modification, rewriting (in any language), hosting, rebranding, redistribution, or commercial use without the prior written permission of Abir Hossain. See [LICENSE](LICENSE).
+> **© 2026 Md. Abir Hossain. All rights reserved.** ChatBox is proprietary software — no copying, modification, rewriting (in any language), hosting, rebranding, redistribution, or commercial use without the prior written permission of Md. Abir Hossain. See [LICENSE](LICENSE).
 
 A real-time messaging PWA that brings together the best of WhatsApp, Messenger, Instagram and Snapchat — and adds what none of them have: 13 games inside your chats, Watch Together, and group games you can spectate live.
 
@@ -135,14 +135,14 @@ Backend (one-time, in your own Supabase project):
 ├── DEPLOY_GUIDE.md       # Cloudflare deploy + GitHub push steps
 ├── .env.example          # secret names only — never real values
 ├── LICENSE               # ChatBox Proprietary License — all rights reserved
-└── COPYRIGHT             # Copyright (c) 2026 Abir Hossain
+└── COPYRIGHT             # Copyright (c) 2026 Md. Abir Hossain
 ```
 
 ## License
 
-ChatBox is designed, built and owned by **Abir Hossain**. **Copyright © 2026 Abir Hossain — all rights reserved.**
+ChatBox is designed, built and owned by **Md. Abir Hossain**. **Copyright © 2026 Md. Abir Hossain — all rights reserved.**
 
-ChatBox is **proprietary software; no open-source license is granted.** Viewing this repository on GitHub, or using the official hosted app as an end user, grants no right to reuse the code. Without the prior written permission of Abir Hossain, you may **not**:
+ChatBox is **proprietary software; no open-source license is granted.** Viewing this repository on GitHub, or using the official hosted app as an end user, grants no right to reuse the code. Without the prior written permission of Md. Abir Hossain, you may **not**:
 
 - copy, reproduce, or clone-for-reuse this software or any part of it;
 - modify, adapt, translate, port, or rewrite it — including rewriting it in another programming language, framework, or platform, or recreating it as a derivative or clone;

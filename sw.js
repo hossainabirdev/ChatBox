@@ -1,12 +1,12 @@
 /* ================================================================
-   ChatBox service worker -- Copyright (c) 2026 Abir Hossain.
+   ChatBox service worker -- Copyright (c) 2026 Md. Abir Hossain.
    All rights reserved. Proprietary software: no copying,
    modification, rewriting (in any language), hosting, rebranding,
    redistribution, or commercial use without the prior written
-   permission of Abir Hossain. See LICENSE.
+   permission of Md. Abir Hossain. See LICENSE.
    Ownership fingerprint (SHA-256): 934479c58f2f61a47f7f1079b19270e37c2badfb47fbd99d28f2e77494a3ae87
    ================================================================ */
-const __CHATBOX_OWNER__ = Object.freeze({ app: 'ChatBox', owner: 'Abir Hossain', copyright: 'Copyright (c) 2026 Abir Hossain. All rights reserved.', fingerprint: '934479c58f2f61a47f7f1079b19270e37c2badfb47fbd99d28f2e77494a3ae87' });
+const __CHATBOX_OWNER__ = Object.freeze({ app: 'ChatBox', owner: 'Md. Abir Hossain', copyright: 'Copyright (c) 2026 Md. Abir Hossain. All rights reserved.', fingerprint: '934479c58f2f61a47f7f1079b19270e37c2badfb47fbd99d28f2e77494a3ae87' });
 /* ChatBox v181 service worker — tab-closed push notifications + PWA.
    Shows a push notification even when no ChatBox tab is open,
    as long as Chrome runs in the background and push is enabled.
