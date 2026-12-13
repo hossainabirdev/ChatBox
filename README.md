@@ -152,4 +152,4 @@ ChatBox is **proprietary software; no open-source license is granted.** Viewing 
 - sell it, charge for it, or use it commercially or to generate revenue in any way;
 - use it to train, fine-tune, or evaluate any machine-learning or AI model.
 
-ChatBox is protected under the **Copyright Act, 2000 of Bangladesh** and the **Berne Convention**. Unauthorized use is copyright infringement and may lead to takedown notices and legal action. Full terms: [LICENSE](LICENSE) and [COPYRIGHT](COPYRIGHT). Permission requests: [github.com/hossainabirdev](https://github.com/hossainabirdev) · hossainabirdev@gmail.com.
+ChatBox is protected under the **Copyright Act, 2023 of Bangladesh (Act No. 34 of 2023)** and the **Berne Convention**. Unauthorized use is copyright infringement and may lead to takedown notices and legal action. Full terms: [LICENSE](LICENSE) and [COPYRIGHT](COPYRIGHT). Permission requests: [github.com/hossainabirdev](https://github.com/hossainabirdev) · hossainabirdev@gmail.com.
