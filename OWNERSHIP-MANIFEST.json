@@ -11,8 +11,8 @@
   "files": {
     ".env.example": "0199a1fca3a8698bf213ea33667a64a3d018074c52e993bb5edcef1ba58c0c2a",
     ".gitignore": "83d7d802edd2bfe015f2d3d944d589436f7bdc51ffaeeb3a4b9c25f4a7b66672",
-    "AGENTS.md": "f38f5ddb232a1a9988d1d5dbeb611c8da22e5ae09133d8506ec448c21f365c30",
-    "AI-NOTICE.md": "2d172863b335556dc58a36b810408f39ddbf35aecdf8d6d922b079b082130fd5",
+    "AGENTS.md": "4a25873dcd4029fc3efd1422659adc37a290247968ceb25561b32b720f86940c",
+    "AI-NOTICE.md": "c8a3ac42235b3753372f842256054363c06e05a56e951b5790525175630259ae",
     "COPYRIGHT": "6bb74fdd77cb9e5a4a35df717ca475ec84ed11e06d8438636b07482f022e6c25",
     "DEPLOY_GUIDE.md": "873d5a902a14c2f095209c850f7fb47b1d3bbd9ce0be812d05dd371e956231da",
     "LICENSE": "aba0c003c4249c829bc9234d501ce0591c44c93e1d2a7d596433a59c07be6924",
@@ -24,15 +24,16 @@
     "icon-192.png": "97f94b8277f0c8c73d28ab5c930e579325719a59c2d9a21773c6d91749be733b",
     "icon-512.png": "2b72166f4379d3975b12dfb1a326e4a1f7c9992b2dd7ff8f3d7db187787eeee0",
     "icon-maskable-512.png": "82f397232e334b967d8ab972a78a3d49bf19406214a0cbe12295a66c943dcca4",
-    "index.html": "30dd70e2c07e889bda6a2606a10c5e3092deadf13c2520649cb07e3b8ca55b28",
+    "index.html": "9e566aec28c4fcaf6481c525b139ccc23dbf47b4b473cb2065184e729976d2f9",
     "logo.png": "dc9cdeed0dcfc3e179d7c08ddc4f855027c865a68dcda4dce2b20e1d9654cc26",
     "manifest.json": "60617c3649264b824da789db64720816a8d3a132e2f3de5598f62ae4edd60e60",
+    "ownership-beacon.js": "ea8d21df37329c5b1764037272fc6ef84eb2f6d44bdb19276ad4b451a1ed1c39",
     "supabase-v172.sql": "5715b1fbab89e5fc66f8335ca2ca1815d67aa6e85ce7405e20ebaa5f6c85dafa",
     "sw.js": "26f5ccd294ddd5a19a82c496870e454f45ce612979e84a292b3ba1d6dbddfe20"
   },
   "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAOO5VA9Tvr+w0QOFbYx1OYpgMk63vvSYPxs1Mt+72x/c=\n-----END PUBLIC KEY-----\n",
-  "signature": "1Mw9GTa2aVkytwMUeSO89606ZurJcH2rVuYvxBPQ2nFZ3r1ykyQC07XKEDZTpSgwZ/XVwNFsYc/e9vQJwng1AA==",
+  "signature": "faKy4X9ADIx+8kgoddhZ2DTq+7T3IwKJxSXlIqIhKWYs0jW1nJpcggxlZdLhLz/XlwyR4Cq1R955dqJpT4QgAA==",
   "note": "Unsigned until owner runs sign-manifest.mjs. Private key is never committed.",
-  "generatedAt": "2026-12-13T04:33:14.682Z",
-  "signedAt": "2026-12-13T04:33:22.157Z"
+  "generatedAt": "2026-12-13T08:27:23.923Z",
+  "signedAt": "2026-12-13T08:27:33.630Z"
 }
