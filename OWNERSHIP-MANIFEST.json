@@ -1,0 +1,15 @@
+{
+  "project": "ChatBox",
+  "owner": "Abir Hossain",
+  "github": "hossainabirdev",
+  "copyright": "(c) 2026 Abir Hossain. All Rights Reserved.",
+  "license": "Proprietary \u2014 see LICENSE",
+  "repository": "https://github.com/hossainabirdev/ChatBox",
+  "live": "https://chatbox01.pages.dev",
+  "fingerprint": "934479c58f2f61a47f7f1079b19270e37c2badfb47fbd99d28f2e77494a3ae87 (SHA-256)",
+  "algorithm": "SHA-256",
+  "files": {},
+  "publicKeyPem": null,
+  "signature": null,
+  "note": "Run generate-manifest.mjs in the repo, then sign-manifest.mjs (owner only). Private key never committed."
+}
