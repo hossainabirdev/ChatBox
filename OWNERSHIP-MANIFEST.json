@@ -11,11 +11,11 @@
   "files": {
     ".env.example": "0199a1fca3a8698bf213ea33667a64a3d018074c52e993bb5edcef1ba58c0c2a",
     ".gitignore": "83d7d802edd2bfe015f2d3d944d589436f7bdc51ffaeeb3a4b9c25f4a7b66672",
-    "AGENTS.md": "868bf6ba67e7068feaf075bd0c7a21af2d0501ce83e3c426d9f03bea7a63041c",
-    "AI-NOTICE.md": "208ec4372b9cef2eeadf5f51ac559069a39909785224c499977cc297a5279cdf",
+    "AGENTS.md": "f38f5ddb232a1a9988d1d5dbeb611c8da22e5ae09133d8506ec448c21f365c30",
+    "AI-NOTICE.md": "2d172863b335556dc58a36b810408f39ddbf35aecdf8d6d922b079b082130fd5",
     "COPYRIGHT": "6bb74fdd77cb9e5a4a35df717ca475ec84ed11e06d8438636b07482f022e6c25",
     "DEPLOY_GUIDE.md": "873d5a902a14c2f095209c850f7fb47b1d3bbd9ce0be812d05dd371e956231da",
-    "LICENSE": "eae1efd904744a0db8242b06a0a0962016f077b61727bef7774b930012d882c9",
+    "LICENSE": "aba0c003c4249c829bc9234d501ce0591c44c93e1d2a7d596433a59c07be6924",
     "README.md": "f83ec1bbb4d3ce9322f90cf00968bbc746550910398a4d4246330e6bfa937b8b",
     "_headers": "3b655481491ed905b31f4a63a04e1e539ccf063e33a0895b1dbb9b6038e1a208",
     "assets/banner.gif": "7def2e02f2c200874b38ffdbf065785bc94db44bc04cd1dcd695759c9f1e88da",
@@ -31,8 +31,8 @@
     "sw.js": "26f5ccd294ddd5a19a82c496870e454f45ce612979e84a292b3ba1d6dbddfe20"
   },
   "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAOO5VA9Tvr+w0QOFbYx1OYpgMk63vvSYPxs1Mt+72x/c=\n-----END PUBLIC KEY-----\n",
-  "signature": "icWilRuiBAd3EP0US1BBZDH+j1dQq2/Zwkts742ZvVIoWdcIyuNiXNLGX28aK2u5jnJ7AHeAUhQgl88UPi3gCQ==",
+  "signature": "1Mw9GTa2aVkytwMUeSO89606ZurJcH2rVuYvxBPQ2nFZ3r1ykyQC07XKEDZTpSgwZ/XVwNFsYc/e9vQJwng1AA==",
   "note": "Unsigned until owner runs sign-manifest.mjs. Private key is never committed.",
-  "generatedAt": "2026-12-13T04:29:22.650Z",
-  "signedAt": "2026-12-13T04:29:32.744Z"
+  "generatedAt": "2026-12-13T04:33:14.682Z",
+  "signedAt": "2026-12-13T04:33:22.157Z"
 }
