@@ -11,12 +11,12 @@
   "files": {
     ".env.example": "0199a1fca3a8698bf213ea33667a64a3d018074c52e993bb5edcef1ba58c0c2a",
     ".gitignore": "83d7d802edd2bfe015f2d3d944d589436f7bdc51ffaeeb3a4b9c25f4a7b66672",
-    "AGENTS.md": "1e11abc08143f045ce31528a6674affd94a379b85c6007feb15a97252251259d",
-    "AI-NOTICE.md": "69b662e1eae0d5675669e24e0a80476d39699a029f35af531847dddbe05c9533",
-    "COPYRIGHT": "f84f1ca9914d6fa36256ec2d0045c1156aee0ab4fe6f56d284e23eb377db0604",
+    "AGENTS.md": "868bf6ba67e7068feaf075bd0c7a21af2d0501ce83e3c426d9f03bea7a63041c",
+    "AI-NOTICE.md": "208ec4372b9cef2eeadf5f51ac559069a39909785224c499977cc297a5279cdf",
+    "COPYRIGHT": "6bb74fdd77cb9e5a4a35df717ca475ec84ed11e06d8438636b07482f022e6c25",
     "DEPLOY_GUIDE.md": "873d5a902a14c2f095209c850f7fb47b1d3bbd9ce0be812d05dd371e956231da",
-    "LICENSE": "6d8c6bc3c595c24d2a620193df2d4cd76108af298a700a6bc2c5aa64bf7f8fd1",
-    "README.md": "7732a785e4e9debf02a1b7f7077ef41e9483f20f9ded93ce09d3868b14a717d7",
+    "LICENSE": "eae1efd904744a0db8242b06a0a0962016f077b61727bef7774b930012d882c9",
+    "README.md": "f83ec1bbb4d3ce9322f90cf00968bbc746550910398a4d4246330e6bfa937b8b",
     "_headers": "3b655481491ed905b31f4a63a04e1e539ccf063e33a0895b1dbb9b6038e1a208",
     "assets/banner.gif": "7def2e02f2c200874b38ffdbf065785bc94db44bc04cd1dcd695759c9f1e88da",
     "chatbox-call-doodle-bg.jpg": "d444a8f74669bbafa2fbb5108abae17988acf0ab08bb3b2dbe2d950207672b28",
@@ -27,15 +27,12 @@
     "index.html": "30dd70e2c07e889bda6a2606a10c5e3092deadf13c2520649cb07e3b8ca55b28",
     "logo.png": "dc9cdeed0dcfc3e179d7c08ddc4f855027c865a68dcda4dce2b20e1d9654cc26",
     "manifest.json": "60617c3649264b824da789db64720816a8d3a132e2f3de5598f62ae4edd60e60",
-    "scripts/ownership/generate-manifest.mjs": "c0a45c90b73b48d7c5cad70356ec95cd7dbc369ce546db71db6ef253fb32a2c6",
-    "scripts/ownership/sign-manifest.mjs": "8c87a54ddf24d27271545103d6257d565a8157c926ebdbfa50d66347b50dbcdc",
-    "scripts/ownership/verify-manifest.mjs": "670cba5cb338ea0d1f104669530e5b7f3ff9b7220a26b56b11705a76e4f8c0f5",
     "supabase-v172.sql": "5715b1fbab89e5fc66f8335ca2ca1815d67aa6e85ce7405e20ebaa5f6c85dafa",
     "sw.js": "26f5ccd294ddd5a19a82c496870e454f45ce612979e84a292b3ba1d6dbddfe20"
   },
   "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAOO5VA9Tvr+w0QOFbYx1OYpgMk63vvSYPxs1Mt+72x/c=\n-----END PUBLIC KEY-----\n",
-  "signature": "QAxoLLs8t44bVOCDcfDe1mHKp8Id9CMu03z9VjxyIvpvRHrf9XZtSIYaJoYT4ZorwUIEwjDT707dx3kFyQnkBQ==",
+  "signature": "icWilRuiBAd3EP0US1BBZDH+j1dQq2/Zwkts742ZvVIoWdcIyuNiXNLGX28aK2u5jnJ7AHeAUhQgl88UPi3gCQ==",
   "note": "Unsigned until owner runs sign-manifest.mjs. Private key is never committed.",
-  "generatedAt": "2026-12-13T03:08:09.188Z",
-  "signedAt": "2026-12-13T03:26:32.306Z"
+  "generatedAt": "2026-12-13T04:29:22.650Z",
+  "signedAt": "2026-12-13T04:29:32.744Z"
 }
